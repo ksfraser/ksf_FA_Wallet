@@ -1,6 +1,6 @@
 # UC-WAL-001 — Petty Cash Balancing
 
-@BABOK Related: (standalone import — no BR ancestor) — imported from Mantis #0000031
+@BABOK Related: UC-WAL-001, UAT--WAL-001
 Status: Imported (new / open) — needs review
 Module: ksf_FA_Wallet
 Imported as: Use Case (Mantis type: IDEA)
